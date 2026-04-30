@@ -2,7 +2,6 @@
 
 A Flutter-based CRUD application using **Back4App** (Backend-as-a-Service) for cloud-based task management with user authentication.
 
-![Login Screen](screenshots/01_login_screen.png)
 
 ---
 
