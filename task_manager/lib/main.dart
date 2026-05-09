@@ -8,8 +8,8 @@ void main() async {
 
   // Back4App credentials
   // Get these from: Back4App Dashboard → App Settings → Security & Keys
-  const keyApplicationId = 'gwKy7pdGebR5G42tYoLFvYIYfzocm5lie8XZ3K94';
-  const keyJavaScriptKey = '91lub3q9Ya4nkVbENJdEyj61nx9GaLItYG6AdpsU';
+  const keyApplicationId = '';
+  const keyJavaScriptKey = '';
   const keyParseServerUrl = 'https://parseapi.back4app.com';
 
   await Parse().initialize(
